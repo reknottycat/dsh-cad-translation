@@ -169,3 +169,8 @@ dsh-cad-translation/
 ├── docs/dsh-plugin.md     # integration design + verification record
 └── tests/                 # node:test suites + mock backend
 ```
+
+## 验证地图 / Verification map
+
+见 [docs/verification-map.md](docs/verification-map.md)（版本绑定的验证入口、正反例与未核边界）。
+See [docs/verification-map.md](docs/verification-map.md) for the version-bound verification map.
